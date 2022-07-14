@@ -13,10 +13,10 @@ Donde los parámetros "Pin1" hasta el "Pin4" indica los pines del registro de de
 ## Métodos:
 Cabe mencionar que los métodos y constructores son casi (Solo le puse mayúscula en la primera letra de los métodos) iguales a la librería Stepper de Arduino, para que sea mucho mas fácil de implementar con códigos que se hayan escrito para esa librería.
 Lo único que habría que hacer para adaptar el codigo:
-* Sustituir la librería original "Stepper.h" por la nueva, "StepperSR.h" en el programa.
-* Añadir la función InitSR() con sus parámetros en el bloque "Void Setup" del sketch.
-* Cambiar los constructores de "Stepper" a "StepperSR"
-* Y por ultimo, colocar en mayúsculas la primera letra de los métodos. Es decir "step" pasa a ser "Step" y "setSpeed" pasa a ser "SetSpeed".
+1. Sustituir la librería original "Stepper.h" por la nueva, "StepperSR.h" en el programa.
+2. Añadir la función InitSR() con sus parámetros en el bloque "Void Setup" del sketch.
+3. Cambiar los constructores de "Stepper" a "StepperSR"
+4. Y por ultimo, colocar en mayúsculas la primera letra de los métodos. Es decir "step" pasa a ser "Step" y "setSpeed" pasa a ser "SetSpeed".
 
 ### NombreInstancia.Step(int Pasos)
 Este método hace girar el motor la cantidad de pasos que le coloques como parámetro. Si la cantidad es positiva, girara en sentido horario, si es negativa, girara en sentido antihorario. Cabe aclarar que este método no tiene rampa de aceleración/desaceleración, por lo que la correcta elección
